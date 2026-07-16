@@ -1,0 +1,26 @@
+{
+  "source": "https://agentic-commerce-protocol.com/docs/commerce/specs/feed",
+  "read_on": "2026-07-17",
+  "honesty_note": "The ACP Product Feed Spec page renders its field reference progressively. These 18 attributes are the ones that could be read VERBATIM from the page. This is NOT the complete ACP field list -- the spec's basic-product-data section (title, description, price, availability, gtin, brand, etc.) did not render in the extract. Only these 18 are cited as ACP fields anywhere in this repo. No ACP field name has been invented or inferred.",
+  "spec_owner": "Open standard from Stripe, OpenAI, and Meta",
+  "attributes": [
+    {"attribute": "item_group_title", "type": "String (UTF-8 text)", "description": "Group product title", "example": "Men's Trail Running Shoes", "requirement": "Optional"},
+    {"attribute": "color", "type": "String", "description": "Variant color", "example": "Blue", "requirement": "Recommended (apparel)"},
+    {"attribute": "size", "type": "String", "description": "Variant size", "example": "10", "requirement": "Recommended (apparel)"},
+    {"attribute": "size_system", "type": "Country code", "description": "Size system", "example": "US", "requirement": "Recommended (apparel)"},
+    {"attribute": "gender", "type": "Enum", "description": "Gender target", "example": "male", "requirement": "Recommended (apparel)"},
+    {"attribute": "offer_id", "type": "String", "description": "Offer ID (SKU+seller+price)", "example": "SKU12345-Blue-79.99", "requirement": "Recommended"},
+    {"attribute": "Custom_variant1_category", "type": "String", "description": "Custom variant dimension 1", "example": "Size_Type", "requirement": "Optional"},
+    {"attribute": "Custom_variant1_option", "type": "String", "description": "Custom variant 1 option", "example": "Petite / Tall / Maternity", "requirement": "Optional"},
+    {"attribute": "Custom_variant2_category", "type": "String", "description": "Custom variant dimension 2", "example": "Wood_Type", "requirement": "Optional"},
+    {"attribute": "Custom_variant2_option", "type": "String", "description": "Custom variant 2 option", "example": "Oak / Mahogany / Walnut", "requirement": "Optional"},
+    {"attribute": "Custom_variant3_category", "type": "String", "description": "Custom variant dimension 3", "example": "Cap_Type", "requirement": "Optional"},
+    {"attribute": "Custom_variant3_option", "type": "String", "description": "Custom variant 3 option", "example": "Snapback / Fitted", "requirement": "Optional"},
+    {"attribute": "shipping", "type": "String", "description": "Shipping method/cost/region", "example": "US:CA:Overnight:16.00 USD", "requirement": "Required where applicable"},
+    {"attribute": "delivery_estimate", "type": "Date", "description": "Estimated arrival date", "example": "2025-08-12", "requirement": "Optional"},
+    {"attribute": "seller_name", "type": "String", "description": "Seller name", "example": "Example Store", "requirement": "Required / Display"},
+    {"attribute": "seller_url", "type": "URL", "description": "Seller page", "example": "https://example.com/store", "requirement": "Required"},
+    {"attribute": "seller_privacy_policy", "type": "URL", "description": "Seller-specific policies", "example": "https://example.com/privacy", "requirement": "Required, if enabled_checkout is true"},
+    {"attribute": "seller_tos", "type": "URL", "description": "Seller-specific terms of service", "example": "https://example.com/terms", "requirement": "Required, if enabled_checkout is true"}
+  ]
+}

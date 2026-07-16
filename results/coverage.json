@@ -1,0 +1,246 @@
+{
+  "acp_note": "ACP names cited only where read verbatim; see docs/acp_fields_verbatim.json",
+  "acp_map": {
+    "color": {
+      "acp_field": "color",
+      "acp_requirement": "Recommended (apparel)"
+    },
+    "size": {
+      "acp_field": "size",
+      "acp_requirement": "Recommended (apparel)"
+    },
+    "sku": {
+      "acp_field": "offer_id",
+      "acp_requirement": "Recommended"
+    },
+    "brand": {
+      "acp_field": "seller_name",
+      "acp_requirement": "Required / Display"
+    },
+    "shipping": {
+      "acp_field": "shipping",
+      "acp_requirement": "Required where applicable"
+    },
+    "price": {
+      "acp_field": null,
+      "acp_requirement": "category-natural"
+    },
+    "weight": {
+      "acp_field": null,
+      "acp_requirement": "category-natural; shipping-relevant"
+    },
+    "ingredients": {
+      "acp_field": null,
+      "acp_requirement": "category-natural (skincare)"
+    }
+  },
+  "n_products": 1198,
+  "all_stores": {
+    "color": {
+      "ABSENT": {
+        "n": 1052,
+        "pct": 87.8
+      },
+      "TITLE_ONLY": {
+        "n": 145,
+        "pct": 12.1
+      },
+      "STRUCTURED": {
+        "n": 1,
+        "pct": 0.1
+      }
+    },
+    "size": {
+      "ABSENT": {
+        "n": 457,
+        "pct": 38.1
+      },
+      "TITLE_ONLY": {
+        "n": 541,
+        "pct": 45.2
+      },
+      "STRUCTURED": {
+        "n": 200,
+        "pct": 16.7
+      }
+    },
+    "sku": {
+      "STRUCTURED": {
+        "n": 1196,
+        "pct": 99.8
+      },
+      "ABSENT": {
+        "n": 2,
+        "pct": 0.2
+      }
+    },
+    "brand": {
+      "STRUCTURED": {
+        "n": 1198,
+        "pct": 100.0
+      }
+    },
+    "shipping": {
+      "ABSENT": {
+        "n": 1198,
+        "pct": 100.0
+      }
+    },
+    "price": {
+      "STRUCTURED": {
+        "n": 1198,
+        "pct": 100.0
+      }
+    },
+    "weight": {
+      "SENTINEL": {
+        "n": 937,
+        "pct": 78.2
+      },
+      "STRUCTURED": {
+        "n": 261,
+        "pct": 21.8
+      }
+    },
+    "ingredients": {
+      "ABSENT": {
+        "n": 1198,
+        "pct": 100.0
+      }
+    }
+  },
+  "per_store": {
+    "bluenectar": {
+      "n_products": 116,
+      "states": {
+        "color": {
+          "ABSENT": 97,
+          "TITLE_ONLY": 18,
+          "STRUCTURED": 1
+        },
+        "size": {
+          "ABSENT": 14,
+          "TITLE_ONLY": 72,
+          "STRUCTURED": 30
+        },
+        "sku": {
+          "STRUCTURED": 116
+        },
+        "brand": {
+          "STRUCTURED": 116
+        },
+        "shipping": {
+          "ABSENT": 116
+        },
+        "price": {
+          "STRUCTURED": 116
+        },
+        "weight": {
+          "SENTINEL": 6,
+          "STRUCTURED": 110
+        },
+        "ingredients": {
+          "ABSENT": 116
+        }
+      }
+    },
+    "mamaearth": {
+      "n_products": 500,
+      "states": {
+        "color": {
+          "ABSENT": 420,
+          "TITLE_ONLY": 80
+        },
+        "size": {
+          "TITLE_ONLY": 423,
+          "ABSENT": 77
+        },
+        "sku": {
+          "STRUCTURED": 500
+        },
+        "brand": {
+          "STRUCTURED": 500
+        },
+        "shipping": {
+          "ABSENT": 500
+        },
+        "price": {
+          "STRUCTURED": 500
+        },
+        "weight": {
+          "SENTINEL": 500
+        },
+        "ingredients": {
+          "ABSENT": 500
+        }
+      }
+    },
+    "plumgoodness": {
+      "n_products": 322,
+      "states": {
+        "color": {
+          "TITLE_ONLY": 29,
+          "ABSENT": 293
+        },
+        "size": {
+          "ABSENT": 240,
+          "TITLE_ONLY": 41,
+          "STRUCTURED": 41
+        },
+        "sku": {
+          "STRUCTURED": 322
+        },
+        "brand": {
+          "STRUCTURED": 322
+        },
+        "shipping": {
+          "ABSENT": 322
+        },
+        "price": {
+          "STRUCTURED": 322
+        },
+        "weight": {
+          "STRUCTURED": 21,
+          "SENTINEL": 301
+        },
+        "ingredients": {
+          "ABSENT": 322
+        }
+      }
+    },
+    "soulflower": {
+      "n_products": 260,
+      "states": {
+        "color": {
+          "ABSENT": 242,
+          "TITLE_ONLY": 18
+        },
+        "size": {
+          "ABSENT": 126,
+          "STRUCTURED": 129,
+          "TITLE_ONLY": 5
+        },
+        "sku": {
+          "STRUCTURED": 258,
+          "ABSENT": 2
+        },
+        "brand": {
+          "STRUCTURED": 260
+        },
+        "shipping": {
+          "ABSENT": 260
+        },
+        "price": {
+          "STRUCTURED": 260
+        },
+        "weight": {
+          "SENTINEL": 130,
+          "STRUCTURED": 130
+        },
+        "ingredients": {
+          "ABSENT": 260
+        }
+      }
+    }
+  }
+}
